@@ -18,6 +18,6 @@ To type check:
 bun check
 ```
 
-Run `bun fmt` to format the code.
+Run `bun lint` to find problems in the code and `bun fmt` to format it.
 
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+This project was created using `bun init` in bun v1.5.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
